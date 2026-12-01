@@ -1359,5 +1359,19 @@
     "title": "Staff Software Engineer",
     "fit_score": 9,
     "alerted": true
+  },
+  "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d": {
+    "first_seen": "2026-12-01T23:26:32.015753",
+    "company": "Supabase",
+    "title": "Software Engineer - PipelinesRemote, GlobalApply for position",
+    "fit_score": 8,
+    "alerted": true
+  },
+  "https://apply.workable.com/j/316171638E": {
+    "first_seen": "2026-12-01T23:27:00.515507",
+    "company": "Divio",
+    "title": "Senior Frontend DeveloperSwitzerland, Germany, Sweden / Remote",
+    "fit_score": 1,
+    "alerted": false
   }
 }
